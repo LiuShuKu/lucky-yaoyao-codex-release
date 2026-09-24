@@ -1,4 +1,4 @@
-# 瑶瑶 Codex 账号切换器
+#  Codex 账号切换器
 
 一键切换 Codex 账号 / 卡密激活的桌面工具,支持 Windows 与 macOS。
 
